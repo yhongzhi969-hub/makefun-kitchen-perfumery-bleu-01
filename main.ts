@@ -3,6 +3,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Citrus and mint open it, cedar and sandalwood carry it, incense dries it down.
+// Original proportions from public note families, not a copied formula.
 const line =
   "Inspired-by bleu-style kitchen perfume (original blend, public notes only): 70g perfumer's alcohol; lemon oil 1.2g, grapefruit 1.0g, mint 0.4g, ginger 0.5g, cedarwood 1.6g, sandalwood 1.2g, incense 0.6g. Mix oils, add alcohol, rest 14 days in the dark, shake daily. Patch-test on inner elbow 24h before wearing; keep away from flame and eyes.";
 
